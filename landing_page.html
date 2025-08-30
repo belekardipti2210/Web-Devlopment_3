@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    body {
+      background: #f9f9f9;
+      color: #333;
+    }
+    header {
+      width: 100%;
+      background: #333;
+      color: #fff;
+      padding: 20px 0;
+      position: fixed;
+      top: 0;
+      z-index: 1000;
+    }
+    nav {
+      width: 90%;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    nav h1 {
+      font-size: 24px;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+    }
+    nav ul li {
+      margin: 0 15px;
+    }
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 18px;
+      transition: color 0.3s ease;
+    }
+    nav ul li a:hover {
+      color: #00bcd4;
+    }
+    section {
+      padding: 100px 20px;
+      text-align: center;
+      min-height: 100vh;
+    }
+    #home {
+      background: #00bcd4;
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+    }
+    #home h1 {
+      font-size: 50px;
+    }
+    #home p {
+      font-size: 20px;
+    }
+    #about, #skills, #projects, #achievements, #contact {
+      background: #fff;
+      margin-bottom: 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+    h2 {
+      margin-bottom: 20px;
+      color: #00bcd4;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      background: #00bcd4;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 5px;
+      margin-top: 20px;
+      transition: background 0.3s ease;
+    }
+    .btn:hover {
+      background: #0288d1;
+    }
+    footer {
+      background: #333;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+    /* Smooth Scroll */
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <h1>My Portfolio</h1>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <section id="home">
+    <h1>Hello, I'm Dipti</h1>
+    <p>Computer Science & Engineering (Data Science) Student</p>
+    <a href="#contact" class="btn">Contact Me</a>
+  </section>
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am a passionate Computer Science and Engineering student specializing in Data Science with a minor in Artificial Intelligence & Machine Learning. I maintain a strong academic record with a CGPA above 9.0 in 1st and 2nd year, and currently in my 3rd year. I am enthusiastic about building innovative solutions and learning new technologies.</p>
+    <a href="C:\Users\belek\OneDrive\Desktop\my_resume.pdf" class="btn" download>Download Resume</a>
+  </section>
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>  <h3>
+          <div class="card">✔HTML</div>
+          <div class="card">✔CSS</div>
+          <div class="card">✔JavaScript</div>
+          <div class="card">✔Python</div>
+          <div class="card">✔PowerBi</div>
+          </h3> 
+        </ul>
+  </section>
+  <section id="projects">
+    <h3>Projects</h3>
+    <p>✔ Landing Page Design</p>
+    <p>✔ Portfolio Website</p>
+    <p>✔ Python Data Analysis Projects</p>
+  </section>
+  <section id="achievements">
+    <h3>Achievements</h3>
+    <p>✔ Maintained 9+ CGPA</p>
+    <p>✔ Completed HTML & CSS Certifications</p>
+    <p>✔ Internship in Web Development</p>
+  </section>
+  <section id="contact">
+    <h3>Contact Me</h3>
+    <p>Email: abc@gmail.com</p>
+    <p>Phone: +91 91xxxxxxxx</p>
+    <a href="mailto:abc@gmail.com" class="btn">Send Email</a>
+  </section>
+  <footer>
+    <p>© 2025 My Portfolio. All rights reserved.</p>
+  </footer>
+  <script>
+    const sections = document.querySelectorAll("section");
+    window.addEventListener("scroll", () => {
+      sections.forEach(sec => {
+        const top = window.scrollY;
+        const offset = sec.offsetTop - 200;
+        const height = sec.offsetHeight;
+        if (top >= offset && top < offset + height) {
+          sec.style.transition = "0.8s";
+          sec.style.transform = "translateY(0)";
+          sec.style.opacity = "1";
+        }
+      });
+    });
+  </script>
+</body>
+</html>
